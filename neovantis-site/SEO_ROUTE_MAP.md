@@ -61,13 +61,14 @@ All are single-hop 301s to a live 200 page (tested). Both slash variants are lis
 | `/blog/minimally-invasive-pain-management` | `/portfolio/pain-management/` | Closest useful equivalent |
 | `/blog/urology-solutions-modern-clinical-care` | `/portfolio/urology/` | Closest useful equivalent |
 | `/blog/orthopaedic-trauma-hardware-fracture-treatment` | `/portfolio/orthopaedics/` | Closest available orthopaedic page. Review if the wider trauma scope is not confirmed; switch to 404 if the mismatch is unhelpful |
+| `/about-us` and `/about-us/` | `/about/` | Former About page URL |
+| `/blog/innovations-orthopaedic-implant-technology` and `/blog/innovations-orthopaedic-implant-technology/` | `/portfolio/orthopaedics/` | Closest available orthopaedic page |
+| `/blog/clinically-trusted-medical-solutions` and `/blog/clinically-trusted-medical-solutions/` | `/portfolio/` | General article; portfolio overview is the closest equivalent |
 
 ### Deliberate 404s
 
 | Old URL | Treatment | Reason |
 |---|---|---|
-| `/blog/clinically-trusted-medical-solutions` | 404 (no rule) | Generic claims-led article; no equivalent |
-| `/blog/innovations-orthopaedic-implant-technology` | 404 (no rule) | Covers implant ranges outside confirmed scope |
 | Any other unknown path | 404 | Netlify serves `404.html` with a real 404 status. The old blanket `/* → /404` rule was removed |
 
 A 410 status can be configured later if wanted. A genuine 404 is sufficient for search engines to drop these URLs.

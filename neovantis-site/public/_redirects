@@ -1,6 +1,16 @@
 # Legacy URL redirects (Netlify). Specific rules first. Both slash variants are listed for clarity.
 # Full map and rationale: SEO_ROUTE_MAP.md. Inventory live-domain URLs before launch.
 
+# Former About page
+/about-us                           /about/                               301
+/about-us/                          /about/                               301
+
+# Former blog articles redirected to the nearest portfolio page
+/blog/innovations-orthopaedic-implant-technology     /portfolio/orthopaedics/   301
+/blog/innovations-orthopaedic-implant-technology/    /portfolio/orthopaedics/   301
+/blog/clinically-trusted-medical-solutions           /portfolio/                301
+/blog/clinically-trusted-medical-solutions/          /portfolio/                301
+
 # Speciality pages moved to Portfolio (site restructure, Nov 2026)
 /specialities                       /portfolio/                           301
 /specialities/*                     /portfolio/:splat                     301
@@ -38,9 +48,6 @@
 /blog/urology-solutions-modern-clinical-care/       /portfolio/urology/           301
 /blog/orthopaedic-trauma-hardware-fracture-treatment  /portfolio/orthopaedics/    301
 /blog/orthopaedic-trauma-hardware-fracture-treatment/ /portfolio/orthopaedics/    301
-# Deliberately not redirected (no equivalent; return the genuine 404 page):
-#   /blog/clinically-trusted-medical-solutions
-#   /blog/innovations-orthopaedic-implant-technology
 
 # Blog index
 /blog                               /insights/                            301

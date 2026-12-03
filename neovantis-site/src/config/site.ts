@@ -34,8 +34,8 @@ export const business = {
   },
   phone: { display: '031 463 1188', href: 'tel:+27314631188', e164: '+27314631188' },
   email: 'info@neovantis.co.za', // CONFIRM: monitored inbox and routing before launch
-  logo: { src: '/images/neovantis-logo-dark-tm.png', width: 1000, height: 312 },
-  logoOnDark: { src: '/images/neovantis-logo-white-tm.png', width: 1000, height: 313 },
+  logo: { src: '/images/Neovantis%20logo%20final%20dark.png', width: 1476, height: 493 },
+  logoOnDark: { src: '/images/Neovantis%20logo%20final.png', width: 1476, height: 493 },
   // Official company profiles, confirmed by Neovantis. Used in the footer and in Organization sameAs.
   social: [
     { name: 'LinkedIn', icon: 'linkedin', href: 'https://za.linkedin.com/company/neovantis' },
@@ -533,8 +533,8 @@ export const specialities: Speciality[] = [
 ];
 
 /** Home page, Portfolio overview and menu order: lead areas first, then the wider portfolio. */
-export const leadPortfolio: SpecialitySlug[] = ['orthopaedics', 'spinal-surgery', 'neurosurgery'];
-export const widerPortfolio: SpecialitySlug[] = ['urology', 'pain-management', 'radiation-protection'];
+export const leadPortfolio: SpecialitySlug[] = ['orthopaedics', 'spinal-surgery', 'neurosurgery', 'urology'];
+export const widerPortfolio: SpecialitySlug[] = ['pain-management', 'radiation-protection'];
 
 export const specialityBySlug = (slug: string) => specialities.find((s) => s.slug === slug);
 

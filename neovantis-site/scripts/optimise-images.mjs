@@ -62,8 +62,9 @@ for (const [file, base, widths, opts = {}] of jobs) {
 if (only.length) process.exit(0);
 
 // Default Open Graph image using the corporate logo and palette.
-const logo = path.join(SRC, 'neovantis-logo-white-tm.png');
-const logoBuf = await sharp(logo).resize({ width: 760 }).png().toBuffer();
+// Approved logo; sized and placed so its visible artwork fills the same area as the previous logo.
+const logo = path.join(SRC, 'Neovantis logo final.png');
+const logoBuf = await sharp(logo).resize({ width: 817 }).png().toBuffer();
 const logoMeta = await sharp(logoBuf).metadata();
 const strap = Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
   <rect width="1200" height="630" fill="#312e2d"/>
@@ -78,7 +79,7 @@ const strap = Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3.o
   <text x="600" y="500" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#fff">Specialist medical and surgical solutions  |  Umhlanga, Durban</text>
 </svg>`);
 await sharp(strap)
-  .composite([{ input: logoBuf, left: Math.round((1200 - logoMeta.width) / 2), top: 150 }])
+  .composite([{ input: logoBuf, left: 186, top: 131 }])
   .png({ compressionLevel: 9 })
   .toFile(path.join(OUT, 'og-neovantis.png'));
 console.log('og-neovantis.png written');
